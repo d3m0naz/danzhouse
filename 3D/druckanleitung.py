@@ -84,6 +84,7 @@ SETS = {
             ("Sockel & Dachboden", "hohl und unten offen: Bodenplatte 1,2 mm auf Stegraster; Dachhaut innen 2 mm"),
             ("Treppe verstärkt", "Raumspar-Bodentreppe im OG: Wangen und Stufen jetzt mind. 1,2 mm statt 0,2–0,7 mm"),
             ("Traufkästen verstärkt", "ausgefüllt und bis auf die Druckplatte geführt, Enden an den Dachecken geschlossen"),
+            ("Westfenster geöffnet", "Giebelfenster West wie im Ostgiebel offen, mit Laibung und Rahmen"),
         ],
         "tipps_extra": [
             ("Dach-Optik", "Dach in Terrakotta drucken – „Fuzzy Skin“ (nur äußere Wand) gibt der Dachfläche eine "
@@ -107,8 +108,9 @@ SETS = {
              "Mit Fußboden und Treppenöffnung, Zimmer 13–19, Bad mit Abstellraum, Raumspar-Bodentreppe, "
              "Einbauschrank mit Waschtischnische. Unten 4 Löcher (Ø 3,0 mm), oben 4 Stifte (Ø 2,6 mm)."),
             ("3  Dach", "3_Dach",
-             "Satteldach 38° mit Giebeln, Giebelfenstern, Schornsteinen, Rinnen und Ortgang. Innen hohl und "
-             "unten offen, mit Querstegen und einem Firststeg ausgesteift. Unten 4 Löcher (Ø 3,0 mm)."),
+             "Satteldach 38° mit Giebeln, Giebelfenstern, Schornsteinen, Rinnen und Ortgang. Innen hohl, mit "
+             "Querstegen und einem Firststeg ausgesteift; unten mit einer 1,44 mm starken Bodenplatte geschlossen, "
+             "damit es fest auf der Druckplatte haftet. Unten 4 Löcher (Ø 3,0 mm)."),
         ],
         "einstellungen": [
             ("Düse", "0,4 mm", "alle Wände sind mind. 1,2 mm stark (3 Bahnen)"),
@@ -140,9 +142,9 @@ SETS = {
             ("Maßstab", "67 % der Fassung 1:60, entspricht etwa 1:90"),
             ("Wände verstärkt", "jede Fläche um 0,6 mm nach außen versetzt – Wände und Böden 1,2 mm stärker, überall mind. 1,2 mm"),
             ("Innenmaße", "Räume, Fenster- und Türöffnungen je Seite 0,6 mm kleiner; außen 1,2 mm größer"),
-            ("Kanten", "Außenkanten durch den Versatz leicht gerundet"),
+            ("Kanten", "Außenkanten durch den Versatz leicht gerundet; Unterseite des Dachs flach"),
             ("Stifte & Löcher", "Stifte Ø 2,6 mm statt verkleinert 2,0 mm; Löcher Ø 3,0 mm, 3,4 mm tief"),
-            ("Dachrinnen", "massiv statt hohl"),
+            ("Dach", "unten mit Bodenplatte 1,44 mm geschlossen statt offen (Haftung); Dachrinnen massiv statt hohl"),
             ("Wie bei 1:60", "Glasscheiben, Türblätter, Geländer, Keller, Terrasse und Kellerabgang weggelassen"),
         ],
         "tipps_extra": [

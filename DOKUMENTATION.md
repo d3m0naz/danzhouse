@@ -72,9 +72,9 @@ Das Modell besteht aus drei Teilen, die übereinander gesteckt werden: Erdgescho
 | Ordner | Maßstab | Drucker | Stand |
 |---|---|---|---|
 | `3D/Bambu_Lab_P1S_ohne_Terrasse/` | 1:60 | Bambu Lab P1S | aktuell |
-| `3D/Bambu_Lab_P1S_ohne_Terrasse_1-90/` | 1:90 | Bambu Lab P1S | 67 % des Sets 1:60, Wände verstärkt (mind. 1,2 mm), Stifte Ø 2,6 mm, Löcher Ø 3,0 mm; mit Projektdatei (ca. 17 h, ca. 390 g) und Druckanleitung |
+| `3D/Bambu_Lab_P1S_ohne_Terrasse_1-90/` | 1:90 | Bambu Lab P1S | 67 % des Sets 1:60, Wände verstärkt (mind. 1,2 mm), Stifte Ø 2,6 mm, Löcher Ø 3,0 mm; mit Projektdatei (ca. 17 h, ca. 410 g) und Druckanleitung |
 
-Jeder Ordner enthält die drei Teile als STL, eine Blender-Datei mit den Druckteilen und eine Druckanleitung als PDF. Im Ordner 1:90 liegt statt der Blender-Datei das Skript `erzeuge_1-90.py`, das die drei Teile aus dem Set 1:60 erzeugt.
+Jeder Ordner enthält die drei Teile als STL, eine Blender-Datei mit den Druckteilen und eine Druckanleitung als PDF. Im Ordner 1:90 liegt statt der Blender-Datei das Skript `erzeuge_1-90.py`, das die drei Teile aus dem Set 1:60 erzeugt. Das Dach 1:90 ist unten mit einer 1,44 mm starken Bodenplatte geschlossen und hat eine flache Unterseite; offen stand es nur mit Rahmen und schmalen Stegen auf der Druckplatte und löste sich. Die Fenster im Westgiebel sind wie im Set 1:60 offen.
 
 Die älteren Drucksets – 1:60 mit Terrasse (`3D/Bambu_Lab_P1S/`) und 1:50 für den Bambu Lab A2L (`3D/Bambu_Lab_A2L/`, `Haus_M1-50_A2L.stl`) – wurden am 19.10.2026 entfernt. Sie sind in der Git-Historie und im Quellcode-Archiv von Release 0.9.2 noch enthalten.
 
@@ -84,9 +84,9 @@ Im Ordner `3D/Bambu_Lab_P1S_ohne_Terrasse/` liegt zusätzlich `Haus_M1-60_P1S_Pr
 
 | Teil | Größe | Druckzeit | Material |
 |---|---|---|---|
-| Erdgeschoss | 201 × 177 × 60 mm | 8 h 55 min | 294 g |
-| Obergeschoss | 201 × 160 × 48 mm | 9 h 01 min | 277 g |
-| Dach | 209 × 174 × 81 mm | 9 h 13 min | 246 g |
+| Erdgeschoss | 201 × 177 × 60 mm | 8 h 57 min | 294 g |
+| Obergeschoss | 201 × 160 × 48 mm | 9 h 02 min | 276 g |
+| Dach | 209 × 174 × 81 mm | 9 h 25 min | 247 g |
 | Zusammen | Höhe ca. 18 cm | ca. 27 h | ca. 820 g |
 
 Einstellungen der Projektdatei:
@@ -103,6 +103,8 @@ Am 19.10.2026 wurden zwei zu dünne Stellen verstärkt, beide als zusätzlicher 
 
 - Raumspar-Bodentreppe im Obergeschoss: Wangen und Stufen waren 0,2–0,7 mm stark, jetzt mindestens 1,2 mm.
 - Traufkästen am Dach: Der Boden war 0,34 mm stark und lag 0,45 mm über der Druckplatte. Die Kästen sind jetzt ausgefüllt und stehen auf der Platte, ihre Enden an den Dachecken sind geschlossen.
+
+Am 28.11.2026 wurden die beiden Fenster im Westgiebel des Dachs geöffnet (`oeffne_westfenster_1-60.py`). Sie waren nur ein flacher Rahmen auf geschlossener Wand; jetzt sind sie wie die Ostfenster gebaut, mit Laibung, innerem Rahmen und Öffnung. Wie an den Ostfenstern stützt der Slicer den Sturz von innen. Das Dach ist dabei zu einem wasserdichten Körper vereinigt worden.
 
 Weitere Hinweise zum Drucken und Zusammenstecken stehen in der Druckanleitung im jeweiligen Ordner.
 
@@ -136,4 +138,4 @@ Das Skript braucht reportlab, pillow und trimesh, `blender` im Pfad und die Schr
 ## Bekannte Einschränkungen
 
 - Die Wandschränke im Obergeschoss sind im Text der Druckanleitungen nicht erwähnt.
-- Das Set 1:90 wurde am 18.10.2026 aus den 1:60-Teilen vor der Verstärkung erzeugt. Ein neuer Lauf von `erzeuge_1-90.py` würde die verstärkten Teile verwenden.
+- Erdgeschoss und Obergeschoss 1:90 wurden am 18.10.2026 aus den 1:60-Teilen vor der Verstärkung erzeugt, das Dach am 28.11.2026 aus dem verstärkten Dach 1:60 mit geöffneten Westfenstern. Ein neuer Lauf von `erzeuge_1-90.py` würde auch das Obergeschoss mit der verstärkten Treppe erzeugen.

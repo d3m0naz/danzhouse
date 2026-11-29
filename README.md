@@ -4,14 +4,14 @@
 
 **Ein Einfamilienhaus aus der Zeit um 1950 – Raum für Raum in Blender nachgebaut<br>und als stapelbares 3D-Druckmodell zum Abheben der Geschosse.**
 
-[![Version 0.9.2](https://img.shields.io/badge/Version-0.9.2-b5533c)](https://github.com/d3m0naz/danzhouse/releases/tag/v0.9.2)
+[![Version 0.9.3](https://img.shields.io/badge/Version-0.9.3-b5533c)](https://github.com/d3m0naz/danzhouse/releases/tag/v0.9.3)
 [![Blender 5.2.2 LTS](https://img.shields.io/badge/Blender-5.2.2%20LTS-e87d0d?logo=blender&logoColor=white)](https://www.blender.org/)
 [![Bambu Lab P1S](https://img.shields.io/badge/Drucker-Bambu%20Lab%20P1S-2f3a45)](https://bambulab.com/)
 [![Maßstab 1:60 und 1:90](https://img.shields.io/badge/Ma%C3%9Fstab-1%3A60%20%C2%B7%201%3A90-66727e)](#3d-druck)
 [![Lizenz CC BY-NC 4.0](https://img.shields.io/badge/Lizenz-CC%20BY--NC%204.0-lightgrey)](LICENSE)
 
 [**Website**](https://d3m0naz.github.io/danzhouse/) ·
-[**Downloads**](https://github.com/d3m0naz/danzhouse/releases/tag/v0.9.2) ·
+[**Downloads**](https://github.com/d3m0naz/danzhouse/releases/tag/v0.9.3) ·
 [**Dokumentation**](DOKUMENTATION.md) ·
 [**Druckanleitung 1:60**](3D/Bambu_Lab_P1S_ohne_Terrasse/Druckanleitung_Haus_M1-60_P1S.pdf)
 
@@ -47,7 +47,7 @@ Aus dem Blender-Modell sind Druckdaten für ein Modell aus drei Teilen entstande
 | 🖨️ **Druckteile** | Erdgeschoss, Obergeschoss, Dach |
 | 📐 **Maßstäbe** | 1:60 (ca. 18 cm hoch) und 1:90 (ca. 13 cm hoch) |
 | ⏱️ **Druckzeit** | ca. 27 h (1:60) · ca. 17 h (1:90) |
-| 🧵 **Material** | ca. 820 g (1:60) · ca. 390 g (1:90) PLA |
+| 🧵 **Material** | ca. 820 g (1:60) · ca. 410 g (1:90) PLA |
 | 🎬 **Kameraflug** | 54 Sekunden durchs ganze Haus |
 
 </td>
@@ -95,11 +95,11 @@ Jedes Druckset besteht aus drei Teilen, die mit Stiften an den Ecken aufeinander
 | **Erdgeschoss** | 201 × 177 × 60 mm | 136 × 119 × 41 mm |
 | **Obergeschoss** | 201 × 160 × 48 mm | 136 × 108 × 33 mm |
 | **Dach** | 209 × 174 × 81 mm | 141 × 117 × 55 mm |
-| **Druckzeit** | 27 h 09 min | 16 h 54 min |
-| **PLA** | 817 g · 270 m | 391 g · 129 m |
+| **Druckzeit** | 27 h 23 min | 17 h 12 min |
+| **PLA** | 817 g · 270 m | 410 g · 135 m |
 | **Schichthöhe** | 0,16 mm | 0,12 mm |
 | **Besonderheit** | Dach und Sockel hohl, das spart Material | Wände mind. 1,2 mm, Stifte Ø 2,6 mm in Löchern Ø 3,0 mm |
-| **Projektdatei** | [⬇ Haus_M1-60_P1S_Projekt.3mf](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.2/Haus_M1-60_P1S_Projekt.3mf) | [⬇ Haus_M1-90_P1S_Projekt.3mf](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.2/Haus_M1-90_P1S_Projekt.3mf) |
+| **Projektdatei** | [⬇ Haus_M1-60_P1S_Projekt.3mf](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.3/Haus_M1-60_P1S_Projekt.3mf) | [⬇ Haus_M1-90_P1S_Projekt.3mf](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.3/Haus_M1-90_P1S_Projekt.3mf) |
 | **Einzelteile** | [STL-Dateien](3D/Bambu_Lab_P1S_ohne_Terrasse) | [STL-Dateien](3D/Bambu_Lab_P1S_ohne_Terrasse_1-90) |
 | **Anleitung** | [Druckanleitung (PDF)](3D/Bambu_Lab_P1S_ohne_Terrasse/Druckanleitung_Haus_M1-60_P1S.pdf) | [Druckanleitung (PDF)](3D/Bambu_Lab_P1S_ohne_Terrasse_1-90/Druckanleitung_Haus_M1-90_P1S.pdf) |
 
@@ -124,15 +124,15 @@ Einmal ums Haus, durch die Terrassentür, durch Erdgeschoss und Obergeschoss und
 
 ## Blender-Dateien
 
-Die Blender-Dateien liegen im [Release 0.9.2](https://github.com/d3m0naz/danzhouse/releases/tag/v0.9.2) und im Repository. Erstellt mit Blender 5.2.2 LTS.
+Die Blender-Dateien liegen im [Release 0.9.3](https://github.com/d3m0naz/danzhouse/releases/tag/v0.9.3) und im Repository. Erstellt mit Blender 5.2.2 LTS.
 
 | Datei | Inhalt | Größe |
 |---|---|---:|
-| [`haus.blend`](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.2/haus.blend) | Haus mit Umgebung – Straße, Zaun, Bäume, Nachbarhäuser – und drei Kameraflügen | 43 MB |
-| [`haus_light.blend`](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.2/haus_light.blend) | nur das Haus, mit Terrasse | 0,3 MB |
-| [`haus_light_ohne_terrasse.blend`](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.2/haus_light_ohne_terrasse.blend) | nur das Haus, ohne Terrasse – Grundlage der Drucksets | 0,3 MB |
-| [`haus_eg.blend`](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.2/haus_eg.blend) | Erdgeschoss ohne Decke, für den Blick in die Räume | 0,2 MB |
-| [`haus_og.blend`](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.2/haus_og.blend) | Obergeschoss ohne Decke, für den Blick in die Räume | 0,2 MB |
+| [`haus.blend`](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.3/haus.blend) | Haus mit Umgebung – Straße, Zaun, Bäume, Nachbarhäuser – und drei Kameraflügen | 43 MB |
+| [`haus_light.blend`](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.3/haus_light.blend) | nur das Haus, mit Terrasse | 0,3 MB |
+| [`haus_light_ohne_terrasse.blend`](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.3/haus_light_ohne_terrasse.blend) | nur das Haus, ohne Terrasse – Grundlage der Drucksets | 0,3 MB |
+| [`haus_eg.blend`](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.3/haus_eg.blend) | Erdgeschoss ohne Decke, für den Blick in die Räume | 0,2 MB |
+| [`haus_og.blend`](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.3/haus_og.blend) | Obergeschoss ohne Decke, für den Blick in die Räume | 0,2 MB |
 
 ## Aufbau des Repositorys
 
@@ -188,5 +188,5 @@ Das Hausmodell steht unter der Lizenz [Creative Commons Namensnennung – Nicht 
 <br>
 
 <div align="center">
-<sub>Hausmodell · Version 0.9.2 · Stand 19.10.2026</sub>
+<sub>Hausmodell · Version 0.9.3 · Stand 29.11.2026</sub>
 </div>
