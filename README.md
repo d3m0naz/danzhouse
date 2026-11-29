@@ -48,6 +48,7 @@ Aus dem Blender-Modell sind Druckdaten für ein Modell aus drei Teilen entstande
 | 📐 **Maßstäbe** | 1:60 (ca. 18 cm hoch) und 1:90 (ca. 13 cm hoch) |
 | ⏱️ **Druckzeit** | ca. 27 h (1:60) · ca. 17 h (1:90) |
 | 🧵 **Material** | ca. 820 g (1:60) · ca. 410 g (1:90) PLA |
+| ✅ **Testdruck** | 1:90 mit Version 0.9.3 erfolgreich gedruckt · 1:60 noch ungedruckt |
 | 🎬 **Kameraflug** | 54 Sekunden durchs ganze Haus |
 
 </td>
@@ -98,6 +99,7 @@ Jedes Druckset besteht aus drei Teilen, die mit Stiften an den Ecken aufeinander
 | **Druckzeit** | 27 h 23 min | 17 h 12 min |
 | **PLA** | 817 g · 270 m | 410 g · 135 m |
 | **Schichthöhe** | 0,16 mm | 0,12 mm |
+| **Testdruck** | noch nicht gedruckt | mit Version 0.9.3 erfolgreich gedruckt |
 | **Besonderheit** | Dach und Sockel hohl, das spart Material | Wände mind. 1,2 mm, Stifte Ø 2,6 mm in Löchern Ø 3,0 mm |
 | **Projektdatei** | [⬇ Haus_M1-60_P1S_Projekt.3mf](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.3/Haus_M1-60_P1S_Projekt.3mf) | [⬇ Haus_M1-90_P1S_Projekt.3mf](https://github.com/d3m0naz/danzhouse/releases/download/v0.9.3/Haus_M1-90_P1S_Projekt.3mf) |
 | **Einzelteile** | [STL-Dateien](3D/Bambu_Lab_P1S_ohne_Terrasse) | [STL-Dateien](3D/Bambu_Lab_P1S_ohne_Terrasse_1-90) |
@@ -106,7 +108,7 @@ Jedes Druckset besteht aus drei Teilen, die mit Stiften an den Ecken aufeinander
 <sub>Werte aus Bambu Studio für Bambu PLA Basic, 0,4-mm-Düse, 15 % Gyroid, Druckplatte Textured PEI.</sub>
 
 > [!NOTE]
-> Das Set 1:90 ist neu und noch nicht testgedruckt. Wer es druckt, beginnt am besten mit dem Obergeschoss und prüft, wie die Stifte in den Löchern sitzen.
+> Das Set 1:90 ist mit Version 0.9.3 erfolgreich gedruckt worden. Beide Größen sind auf denselben Stand gebracht, daher sollte auch das Set 1:60 funktionieren; gedruckt ist es bisher noch nicht. Wer es druckt, beginnt am besten mit dem Obergeschoss und prüft, wie die Stifte in den Löchern sitzen.
 
 ### In drei Schritten zum Modell
 

@@ -71,10 +71,12 @@ Das Modell besteht aus drei Teilen, die übereinander gesteckt werden: Erdgescho
 
 | Ordner | Maßstab | Drucker | Stand |
 |---|---|---|---|
-| `3D/Bambu_Lab_P1S_ohne_Terrasse/` | 1:60 | Bambu Lab P1S | aktuell |
-| `3D/Bambu_Lab_P1S_ohne_Terrasse_1-90/` | 1:90 | Bambu Lab P1S | 67 % des Sets 1:60, Wände verstärkt (mind. 1,2 mm), Stifte Ø 2,6 mm, Löcher Ø 3,0 mm; mit Projektdatei (ca. 17 h, ca. 410 g) und Druckanleitung |
+| `3D/Bambu_Lab_P1S_ohne_Terrasse/` | 1:60 | Bambu Lab P1S | aktuell; noch nicht gedruckt |
+| `3D/Bambu_Lab_P1S_ohne_Terrasse_1-90/` | 1:90 | Bambu Lab P1S | 67 % des Sets 1:60, Wände verstärkt (mind. 1,2 mm), Stifte Ø 2,6 mm, Löcher Ø 3,0 mm; mit Projektdatei (ca. 17 h, ca. 410 g) und Druckanleitung; mit Version 0.9.3 erfolgreich gedruckt |
 
 Jeder Ordner enthält die drei Teile als STL, eine Blender-Datei mit den Druckteilen und eine Druckanleitung als PDF. Im Ordner 1:90 liegt statt der Blender-Datei das Skript `erzeuge_1-90.py`, das die drei Teile aus dem Set 1:60 erzeugt. Das Dach 1:90 ist unten mit einer 1,44 mm starken Bodenplatte geschlossen und hat eine flache Unterseite; offen stand es nur mit Rahmen und schmalen Stegen auf der Druckplatte und löste sich. Die Fenster im Westgiebel sind wie im Set 1:60 offen.
+
+Das Set 1:90 ist mit Version 0.9.3 erfolgreich gedruckt worden. Beide Größen sind auf denselben Stand gebracht, daher sollte auch das Set 1:60 funktionieren; gedruckt ist es bisher noch nicht.
 
 Die älteren Drucksets – 1:60 mit Terrasse (`3D/Bambu_Lab_P1S/`) und 1:50 für den Bambu Lab A2L (`3D/Bambu_Lab_A2L/`, `Haus_M1-50_A2L.stl`) – wurden am 19.10.2026 entfernt. Sie sind in der Git-Historie und im Quellcode-Archiv von Release 0.9.2 noch enthalten.
 
